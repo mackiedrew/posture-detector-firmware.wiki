@@ -1,6 +1,6 @@
 # MVP 1:
 
-Objective: Create a wearable that when you slouch it beeps. and when you don’t nothing happens.
+_Objective: Create a wearable that when you slouch it beeps. and when you don’t nothing happens._
 
 ## Hardware
 	
@@ -20,7 +20,7 @@ Objective: Create a wearable that when you slouch it beeps. and when you don’t
 
 # MVP 2:
 
-Objective: Send data from hardware to a minimal web view. (just display it on a page)
+_Objective: Send data from hardware to a minimal web view. (just display it on a page)_
 
 - [ ] Send data from hardware to  computer
 - [ ] Display data on the screen
@@ -28,7 +28,7 @@ Objective: Send data from hardware to a minimal web view. (just display it on a 
 
 # MVP 3:
 
-Objective: Send data from hardware to a mobile phone view. 
+_Objective: Send data from hardware to a mobile phone view. _
 
 - [ ] Setup react native
 - [ ] Connect hardware to phone
@@ -36,7 +36,7 @@ Objective: Send data from hardware to a mobile phone view.
 
 # MVP 4:
 
-Objective: Persist user data to a database + build an API
+_Objective: Persist user data to a database + build an API_
 
 Note: This is pretty much "full product" mode -- involving users, database, api, react native and hardware integration. Checklist to follow. 
 
