@@ -28,7 +28,7 @@ _Objective: Send data from hardware to a minimal web view. (just display it on a
 
 # MVP 3:
 
-_Objective: Send data from hardware to a mobile phone view. _
+_Objective: Send data from hardware to a mobile phone view._
 
 - [ ] Setup react native
 - [ ] Connect hardware to phone
